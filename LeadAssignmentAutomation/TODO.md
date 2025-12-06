@@ -1,0 +1,16 @@
+- [ ] Create custom field metadata: Lead_Score__c.field-meta.xml
+- [ ] Create Apex trigger: LeadScoreTrigger.trigger and LeadScoreTrigger.trigger-meta.xml
+- [ ] Create Apex handler class: LeadScoreHandler.cls and LeadScoreHandler.cls-meta.xml
+- [ ] Create queue metadata: HighPriorityLeadsQueue.queue-meta.xml
+- [ ] Create flow metadata: LeadAssignmentFlow.flow-meta.xml
+- [ ] Create README.md
+- [ ] Provide SFDX commands
+=======
+- [x] Initialize SFDX project structure: Create sfdx-project.json and necessary directories
+- [x] Create custom field metadata: Lead_Score__c.field-meta.xml
+- [x] Create Apex trigger: LeadScoreTrigger.trigger and LeadScoreTrigger.trigger-meta.xml
+- [x] Create Apex handler class: LeadScoreHandler.cls and LeadScoreHandler.cls-meta.xml
+- [x] Create queue metadata: HighPriorityLeadsQueue.queue-meta.xml
+- [x] Create flow metadata: LeadAssignmentFlow.flow-meta.xml
+- [x] Create README.md
+- [x] Provide SFDX commands
